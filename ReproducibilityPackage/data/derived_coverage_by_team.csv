@@ -1,0 +1,5 @@
+team,items,pass,partial,fail,strict_pass_pct
+A,47,45,2,0,95.7
+B,47,47,0,0,100.0
+C,47,40,7,0,85.1
+All,141,132,9,0,93.6

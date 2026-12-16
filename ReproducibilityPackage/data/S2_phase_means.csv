@@ -1,0 +1,10 @@
+phase,scrum_days,ai_factory_no_casl_days,casl_days
+Discovery and Strategy,14.2,3.1,3.1
+Requirements and SRS,8.6,1.9,2.8
+Architecture and SAD,7.3,1.4,2.6
+Hazard Analysis,5.1,0.8,1.8
+Detailed Design / SDD,6.2,Not generated,1.4
+Implementation,18.4,4.2,4.3
+Testing and Evaluation,9.8,2.1,2.3
+Compliance Documentation,12.6,1.9,1.1
+Release,3.1,0.9,0.9

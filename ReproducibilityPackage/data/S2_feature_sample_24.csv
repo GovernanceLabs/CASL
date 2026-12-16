@@ -1,0 +1,25 @@
+feature_id,team,safety_class,inception,release_candidate,total_days,srs_gate_days,sad_gate_days,ha_gate_days,domain
+F-A-001,A,B,2025-12-13,2025-12-30,17.1,3.1,2.3,1.5,Clinical Decision Support
+F-A-002,A,C,2025-11-09,2025-12-01,22.8,3.3,2.1,1.8,Remote Monitoring
+F-A-003,A,B,2025-11-04,2025-11-20,16.9,2.3,2.7,1.9,Medication Management
+F-A-004,A,C,2025-12-18,2026-01-09,22.5,2.8,2.3,1.9,Diagnostic Imaging Assist
+F-A-005,A,B,2025-11-03,2025-11-26,23.6,2.2,2.5,1.7,Patient Engagement
+F-A-006,A,B,2025-11-16,2025-12-11,25.6,2.5,2.1,1.5,Clinical Decision Support
+F-A-007,A,C,2025-11-25,2025-12-17,22,3.2,2.9,1.9,Remote Monitoring
+F-A-008,A,B,2025-11-27,2025-12-13,16.8,2.4,2.8,2.2,Medication Management
+F-B-009,B,B,2025-11-26,2025-12-17,21.8,3.1,2.1,1.6,Clinical Decision Support
+F-B-010,B,C,2025-11-21,2025-12-16,25.9,3.3,3,1.7,Remote Monitoring
+F-B-011,B,B,2025-12-02,2025-12-24,22.4,2.5,2.4,1.6,Medication Management
+F-B-012,B,C,2025-11-20,2025-12-13,23,3,2.1,2,Diagnostic Imaging Assist
+F-B-013,B,B,2025-12-07,2025-12-30,23.3,2.2,2.5,2.3,Patient Engagement
+F-B-014,B,B,2025-12-13,2026-01-04,22.9,2.3,2.4,2.1,Clinical Decision Support
+F-B-015,B,C,2025-11-06,2025-11-24,18.3,2,2.4,1.6,Remote Monitoring
+F-B-016,B,B,2025-11-16,2025-12-11,25.1,2.9,2.9,1.6,Medication Management
+F-C-017,C,B,2025-12-04,2025-12-25,22,3.4,2.6,1.6,Clinical Decision Support
+F-C-018,C,C,2025-11-18,2025-12-13,25.4,2.8,2.9,1.8,Remote Monitoring
+F-C-019,C,B,2025-12-10,2025-12-31,22,2.3,3.2,1.9,Medication Management
+F-C-020,C,C,2025-11-08,2025-12-03,25.6,3.3,2.2,1.5,Diagnostic Imaging Assist
+F-C-021,C,B,2025-12-16,2026-01-07,22.2,2.1,2.5,2.3,Patient Engagement
+F-C-022,C,B,2025-12-06,2025-12-26,20.5,2.8,3.1,2,Clinical Decision Support
+F-C-023,C,C,2025-11-10,2025-12-04,24.8,2.8,2.3,2,Remote Monitoring
+F-C-024,C,B,2025-11-10,2025-11-30,20.9,2.2,2,2,Medication Management

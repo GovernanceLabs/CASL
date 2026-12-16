@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these records, please cite them."
+title: "CASL pilot supporting records and recomputation package"
+authors:
+  - family-names: "[TO INSERT]"
+    given-names: "[TO INSERT]"
+version: "1.0"
+date-released: "2026-12-07"
+# doi: add when the archive (Zenodo/OSF/Figshare) issues one
+# license: set by the participating organisation

@@ -1,0 +1,48 @@
+item,category,checklist_item,team_A,team_B,team_C_consensus,overall_worst_of_teams
+1,Software Development Plan,Software Development Plan (SDP) exists and defines lifecycle...,Pass,Pass,Pass,Pass
+2,Software Development Plan,"SDP identifies processes, activities, and deliverables for e...",Pass,Pass,Pass,Pass
+3,Software Development Plan,Risk management activities integrated into SDP,Pass,Pass,Pass,Pass
+4,Software Development Plan,Documentation and configuration management planned,Pass,Pass,Pass,Pass
+5,Software Development Plan,Verification strategy and controls for development tools (incl. AI agents) defined,Pass,Pass,Pass,Pass
+6,Software Development Plan,Problem resolution and software maintenance processes define...,Pass,Pass,Pass,Pass
+7,Software Requirements Specification,Formal SRS document exists with unique requirement IDs,Pass,Pass,Pass,Pass
+8,Software Requirements Specification,Functional requirements complete and testable,Pass,Pass,Pass,Pass
+9,Software Requirements Specification,"Non-functional requirements (performance, usability, securit...",Pass,Pass,Pass,Pass
+10,Software Requirements Specification,"Interface requirements specified (external systems, users, h...",Pass,Pass,Pass,Pass
+11,Software Requirements Specification,Risk control measures appear as software requirements,Pass,Pass,Pass,Pass
+12,Software Requirements Specification,Requirements reviewed and approved before architecture,Pass,Pass,Pass,Pass
+13,Software Requirements Specification,"Requirements verified for completeness, consistency, testabi...",Partial,Pass,Pass,Partial
+14,Software Requirements Specification,"Design inputs include regulatory, user needs, and safety req...",Pass,Pass,Pass,Pass
+15,Software Requirements Specification,Initial SOUP list identified at requirements stage,Pass,Pass,Partial,Partial
+16,Software Architecture Description,Software Architecture Description (SAD) document exists,Pass,Pass,Pass,Pass
+17,Software Architecture Description,Software items (components) identified and their responsibil...,Pass,Pass,Pass,Pass
+18,Software Architecture Description,Internal and external interfaces specified,Pass,Pass,Pass,Pass
+19,Software Architecture Description,Segregation of safety-critical software items demonstrated,Pass,Pass,Pass,Pass
+20,Software Architecture Description,Architecture maps risk controls to software items,Pass,Pass,Pass,Pass
+21,Software Architecture Description,Architecture verification performed and recorded,Partial,Pass,Pass,Partial
+22,Software Architecture Description,Design options considered and rationale for selected archite...,Pass,Pass,Pass,Pass
+23,Software Architecture Description,SOUP dependencies analysed at architecture level,Pass,Pass,Pass,Pass
+24,Software Detailed Design Document,Software Detailed Design Document (SDD) exists for Class C u...,Pass,Pass,Partial,Partial
+25,Software Detailed Design Document,Algorithms and data structures described for each unit,Pass,Pass,Partial,Partial
+26,Software Detailed Design Document,Error handling and exception pathways specified,Pass,Pass,Pass,Pass
+27,Software Detailed Design Document,Unit interfaces fully specified,Pass,Pass,Pass,Pass
+28,Software Detailed Design Document,Detailed design verified against architecture and requiremen...,Pass,Pass,Pass,Pass
+29,Software Detailed Design Document,Detailed design produced before or concurrent with implement...,Pass,Pass,Pass,Pass
+30,Software Detailed Design Document,Complex state machines and multi-threaded behaviour document...,Pass,Pass,Partial,Partial
+31,Hazard Analysis / Risk Controls,Software Hazard Analysis exists and is current,Pass,Pass,Pass,Pass
+32,Hazard Analysis / Risk Controls,Hazardous situations and sequences of events identified for ...,Pass,Pass,Pass,Pass
+33,Hazard Analysis / Risk Controls,Risk control measures defined and linked to software require...,Pass,Pass,Pass,Pass
+34,Hazard Analysis / Risk Controls,Residual risk evaluated after controls,Pass,Pass,Pass,Pass
+35,Hazard Analysis / Risk Controls,Hazard Analysis performed before detailed design / implement...,Pass,Pass,Pass,Pass
+36,Hazard Analysis / Risk Controls,Risk controls fed back into requirements (SRS delta) where n...,Pass,Pass,Pass,Pass
+37,Hazard Analysis / Risk Controls,Risk control effectiveness verification planned or completed,Pass,Pass,Pass,Pass
+38,Hazard Analysis / Risk Controls,SOUP risk assessment completed,Pass,Pass,Partial,Partial
+39,Design Review Records,Design Review conducted after SRS,Pass,Pass,Pass,Pass
+40,Design Review Records,Design Review conducted after Architecture (SAD),Pass,Pass,Pass,Pass
+41,Design Review Records,Design Review conducted after Detailed Design (where applica...,Pass,Pass,Pass,Pass
+42,Design Review Records,Pre-release Design Review completed,Pass,Pass,Pass,Pass
+43,Design Review Records,"Review records include attendees, issues, decisions, and act...",Pass,Pass,Pass,Pass
+44,Traceability Matrix,Bidirectional traceability matrix exists (User Needs ↔ SRS ↔...,Pass,Pass,Partial,Partial
+45,Traceability Matrix,All risk control requirements traced to design and verificat...,Pass,Pass,Pass,Pass
+46,Traceability Matrix,All SRS requirements traced to system test cases and results,Pass,Pass,Pass,Pass
+47,Traceability Matrix,Traceability breaks trigger assigned corrective actions,Pass,Pass,Partial,Partial

@@ -1,0 +1,41 @@
+record_id,agent,team,output_type,review_date,disposition,revision_notes,reviewer_role
+DISP-1001,SRS Formalisation,A,Structured SRS v1,2025-11-10,Accepted,,Product Lead
+DISP-1002,Architecture Deliberation,B,Risk control mapping,2025-11-11,Accepted,,Chief Architect
+DISP-1003,Hazard Analysis Integration,C,Software Hazard Analysis,2025-11-13,Accepted,,Clinical Safety Officer
+DISP-1004,Detailed Design Synthesis,A,Error handling design,2025-11-14,Accepted,,Technical Lead
+DISP-1005,Design Review Recorder,B,Post-SAD DRR,2025-11-16,Accepted,,Quality Council Member
+DISP-1006,SRS Formalisation,C,Structured SRS v1,2025-11-17,Accepted,,Product Lead
+DISP-1007,Architecture Deliberation,A,SAD with options analysis,2025-11-19,Accepted,,Chief Architect
+DISP-1008,Hazard Analysis Integration,B,Risk control → SRS feedback,2025-11-20,Major Revision,Concurrency locking strategy needs human elaboration,Clinical Safety Officer
+DISP-1009,Detailed Design Synthesis,C,Interface specs,2025-11-22,Accepted,,Technical Lead
+DISP-1010,Design Review Recorder,A,Post-SAD DRR,2025-11-23,Accepted,,Quality Council Member
+DISP-1011,SRS Formalisation,B,SRS delta (risk controls),2025-11-25,Accepted,,Product Lead
+DISP-1012,Architecture Deliberation,C,SAD with options analysis,2025-11-26,Accepted,,Chief Architect
+DISP-1013,Hazard Analysis Integration,A,Software Hazard Analysis,2025-11-28,Accepted,,Clinical Safety Officer
+DISP-1014,Detailed Design Synthesis,B,SDD unit algorithms,2025-11-29,Accepted,,Technical Lead
+DISP-1015,Design Review Recorder,C,Post-SAD DRR,2025-12-01,Accepted,,Quality Council Member
+DISP-1016,SRS Formalisation,A,Initial SOUP list,2025-12-02,Accepted,,Product Lead
+DISP-1017,Architecture Deliberation,B,Risk control mapping,2025-12-04,Accepted,,Chief Architect
+DISP-1018,Hazard Analysis Integration,C,Residual risk table,2025-12-05,Major Revision,Additional threat model required for novel interface,Clinical Safety Officer
+DISP-1019,Detailed Design Synthesis,A,SDD unit algorithms,2025-12-07,Accepted,,Technical Lead
+DISP-1020,Design Review Recorder,B,Post-SRS DRR,2025-12-08,Accepted,,Quality Council Member
+DISP-1021,SRS Formalisation,C,SRS delta (risk controls),2025-12-10,Accepted,,Product Lead
+DISP-1022,Architecture Deliberation,A,SAD with options analysis,2025-12-11,Accepted,,Chief Architect
+DISP-1023,Hazard Analysis Integration,B,Residual risk table,2025-12-13,Accepted,,Clinical Safety Officer
+DISP-1024,Detailed Design Synthesis,C,Error handling design,2025-12-14,Accepted,,Technical Lead
+DISP-1025,Design Review Recorder,A,Post-SRS DRR,2025-12-16,Accepted,,Quality Council Member
+DISP-1026,SRS Formalisation,B,Structured SRS v1,2025-12-17,Accepted,,Product Lead
+DISP-1027,Architecture Deliberation,C,Risk control mapping,2025-12-19,Accepted,,Chief Architect
+DISP-1028,Hazard Analysis Integration,A,Residual risk table,2025-12-20,Major Revision,SOUP version pinning and vulnerability statement missing,Clinical Safety Officer
+DISP-1029,Detailed Design Synthesis,B,SDD unit algorithms,2025-12-22,Major Revision,Edge-case clinical scenario not fully covered,Technical Lead
+DISP-1030,Design Review Recorder,C,Post-SRS DRR,2025-12-23,Accepted,,Quality Council Member
+DISP-1031,SRS Formalisation,A,Initial SOUP list,2025-12-25,Accepted,,Product Lead
+DISP-1032,Architecture Deliberation,B,SAD with options analysis,2025-12-26,Accepted,,Chief Architect
+DISP-1033,Hazard Analysis Integration,C,Software Hazard Analysis,2025-12-28,Accepted,,Clinical Safety Officer
+DISP-1034,Detailed Design Synthesis,A,SDD unit algorithms,2025-12-29,Accepted,,Technical Lead
+DISP-1035,Design Review Recorder,B,Post-SAD DRR,2025-12-31,Accepted,,Quality Council Member
+DISP-1036,SRS Formalisation,C,SRS delta (risk controls),2026-01-01,Accepted,,Product Lead
+DISP-1037,Architecture Deliberation,A,SOUP dependency analysis,2026-01-03,Accepted,,Chief Architect
+DISP-1038,Hazard Analysis Integration,B,Risk control → SRS feedback,2026-01-04,Major Revision,State machine transitions incomplete for error path,Clinical Safety Officer
+DISP-1039,Detailed Design Synthesis,C,Error handling design,2026-01-06,Accepted,,Technical Lead
+DISP-1040,Design Review Recorder,A,Post-SRS DRR,2026-01-07,Accepted,,Quality Council Member

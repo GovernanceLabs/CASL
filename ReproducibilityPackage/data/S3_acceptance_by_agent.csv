@@ -1,0 +1,6 @@
+agent,outputs,accepted_no_minor,major_revision,rejected,acceptance_pct_reported
+SRS Formalisation Agent,112,102,9,1,91.1
+Architecture Deliberation Agent,87,75,10,2,86.2
+Hazard Analysis Integration Agent,64,55,7,2,85.9
+Detailed Design Synthesis Agent,156,122,28,6,78.2
+Design Review Recorder,48,48,0,0,100
